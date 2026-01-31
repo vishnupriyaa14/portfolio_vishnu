@@ -8,7 +8,7 @@ import {
   FaReact,
   FaDatabase,
   FaGithub,
-  FaCloud
+  // FaCloud
 } from 'react-icons/fa';
 
 const skills = [

@@ -1,5 +1,5 @@
 import React from 'react';
-import './Contact.css'; // 👈 Link to external CSS file
+import './Contact.css';
 
 function Contact() {
   return (
@@ -30,32 +30,33 @@ function Contact() {
           <h3>📞 Contact Information</h3>
           <p><strong>Email:</strong> vishnupriya14kp@gmail.com</p>
           <p><strong>Phone:</strong> +91 7539920407</p>
+
           <p>
             <strong>GitHub:</strong>{' '}
             <a href="https://github.com/vishnupriya14" target="_blank" rel="noreferrer">
               github.com/vishnupriya14
             </a>
           </p>
+
           <p>
             <strong>LinkedIn:</strong>{' '}
             <a href="https://www.linkedin.com/in/vishnu-priya14" target="_blank" rel="noreferrer">
               linkedin.com/in/vishnu-priya14
             </a>
           </p>
-        </div>
-        <a>
-        <p><strong>Location:</strong> Erode, Tamil Nadu, India</p>
-        </a>
-        <a
-  href="/Vishnupriya-Resume.pdf"
-  download
-  target="_blank"
-  rel="noreferrer"
-  className="resume-btn"
->
-  📄 Download My Resume
-</a>
 
+          <p><strong>Location:</strong> Erode, Tamil Nadu, India</p>
+        </div>
+
+        <a
+          href="/Vishnupriya-Resume.pdf"
+          download
+          target="_blank"
+          rel="noreferrer"
+          className="resume-btn"
+        >
+          📄 Download My Resume
+        </a>
 
       </div>
     </section>
